@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alex Chen — Creative Developer</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  </head>
+  <body>
+    <div id="cursor-dot"></div>
+    <div id="cursor-ring"></div>
+    <div id="app">
+      <!-- Navigation -->
+      <nav id="nav">
+        <div class="nav-logo">AC</div>
+        <ul class="nav-links">
+          <li><a href="#about" data-nav>About</a></li>
+          <li><a href="#skills" data-nav>Skills</a></li>
+          <li><a href="#projects" data-nav>Projects</a></li>
+          <li><a href="#contact" data-nav>Contact</a></li>
+        </ul>
+        <div class="nav-indicator"></div>
+      </nav>
+
+      <!-- Hero -->
+      <section id="hero">
+        <canvas id="three-canvas"></canvas>
+        <div class="hero-content">
+          <div class="hero-tag">Creative Developer & Designer</div>
+          <h1 class="hero-title">
+            <span class="line">I craft</span>
+            <span class="line gradient-text">digital</span>
+            <span class="line">experiences.</span>
+          </h1>
+          <p class="hero-subtitle">Building immersive interfaces where code meets art.</p>
+          <div class="hero-cta">
+            <a href="#projects" class="btn-primary">View Work</a>
+            <a href="#contact" class="btn-ghost">Let's Talk</a>
+          </div>
+        </div>
+        <div class="scroll-indicator">
+          <span>Scroll</span>
+          <div class="scroll-line"></div>
+        </div>
+      </section>
+
+      <!-- About -->
+      <section id="about">
+        <div class="container">
+          <div class="section-label">01 — About</div>
+          <div class="about-grid">
+            <div class="about-text">
+              <h2 class="section-title">Obsessed with the <span class="gradient-text">intersection</span> of design & technology.</h2>
+              <p>I'm a creative developer with 6+ years building interfaces that push the boundaries of what's possible on the web. My work lives in the space between pixel-perfect design and performant, scalable code.</p>
+              <p>When I'm not building, I'm exploring generative art, contributing to open source, or chasing perfect light for street photography.</p>
+              <div class="about-stats">
+                <div class="stat"><span class="stat-num" data-count="60">0</span><span>+</span><div class="stat-label">Projects</div></div>
+                <div class="stat"><span class="stat-num" data-count="6">0</span><span>+</span><div class="stat-label">Years</div></div>
+                <div class="stat"><span class="stat-num" data-count="24">0</span><span></span><div class="stat-label">Clients</div></div>
+              </div>
+            </div>
+            <div class="about-visual">
+              <canvas id="about-canvas"></canvas>
+              <div class="about-card floating">
+                <div class="card-dot green"></div>
+                <span>Available for work</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Skills -->
+      <section id="skills">
+        <div class="container">
+          <div class="section-label">02 — Skills</div>
+          <h2 class="section-title">Tools of the <span class="gradient-text">trade.</span></h2>
+          <div class="skills-grid">
+            <div class="skill-card" data-delay="0">
+              <div class="skill-icon">⬡</div>
+              <h3>Frontend</h3>
+              <p>React, Vue, Svelte, TypeScript, WebGL, Three.js</p>
+              <div class="skill-bar"><div class="skill-fill" data-pct="95"></div></div>
+            </div>
+            <div class="skill-card" data-delay="100">
+              <div class="skill-icon">◈</div>
+              <h3>Design</h3>
+              <p>Figma, Motion Design, 3D Modeling, Brand Systems</p>
+              <div class="skill-bar"><div class="skill-fill" data-pct="88"></div></div>
+            </div>
+            <div class="skill-card" data-delay="200">
+              <div class="skill-icon">⬢</div>
+              <h3>Backend</h3>
+              <p>Node.js, GraphQL, PostgreSQL, Redis, AWS</p>
+              <div class="skill-bar"><div class="skill-fill" data-pct="80"></div></div>
+            </div>
+            <div class="skill-card" data-delay="300">
+              <div class="skill-icon">◇</div>
+              <h3>Creative</h3>
+              <p>GLSL Shaders, Generative Art, WebXR, Canvas API</p>
+              <div class="skill-bar"><div class="skill-fill" data-pct="92"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects">
+        <div class="container">
+          <div class="section-label">03 — Projects</div>
+          <h2 class="section-title">Selected <span class="gradient-text">work.</span></h2>
+          <div class="projects-list">
+            <div class="project-item" data-index="01">
+              <div class="project-meta">
+                <span class="project-num">01</span>
+                <div class="project-tags"><span>Three.js</span><span>WebGL</span><span>React</span></div>
+              </div>
+              <div class="project-body">
+                <h3>Cosmos — Interactive Universe Explorer</h3>
+                <p>A real-time 3D visualization of 100,000 stars with custom GLSL shaders, constellation mapping, and procedural nebula generation.</p>
+              </div>
+              <div class="project-arrow">→</div>
+            </div>
+            <div class="project-item" data-index="02">
+              <div class="project-meta">
+                <span class="project-num">02</span>
+                <div class="project-tags"><span>GSAP</span><span>Canvas</span><span>TypeScript</span></div>
+              </div>
+              <div class="project-body">
+                <h3>Morpheus — Brand Animation Studio</h3>
+                <p>A no-code platform enabling designers to build complex SVG and canvas animations with timeline control and real-time preview.</p>
+              </div>
+              <div class="project-arrow">→</div>
+            </div>
+            <div class="project-item" data-index="03">
+              <div class="project-meta">
+                <span class="project-num">03</span>
+                <div class="project-tags"><span>WebXR</span><span>Spatial UI</span><span>Node.js</span></div>
+              </div>
+              <div class="project-body">
+                <h3>Prism — Spatial Commerce Platform</h3>
+                <p>An AR-first shopping experience where users inspect products in their physical space with photorealistic material rendering.</p>
+              </div>
+              <div class="project-arrow">→</div>
+            </div>
+            <div class="project-item" data-index="04">
+              <div class="project-meta">
+                <span class="project-num">04</span>
+                <div class="project-tags"><span>AI</span><span>Generative</span><span>Python</span></div>
+              </div>
+              <div class="project-body">
+                <h3>Chroma — Generative Art Engine</h3>
+                <p>A creative tool that uses diffusion models and parametric algorithms to generate unique, print-quality artwork on demand.</p>
+              </div>
+              <div class="project-arrow">→</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact">
+        <canvas id="contact-canvas"></canvas>
+        <div class="container">
+          <div class="section-label">04 — Contact</div>
+          <div class="contact-inner">
+            <h2 class="contact-title">Let's build something <span class="gradient-text">remarkable.</span></h2>
+            <p class="contact-sub">Open to freelance projects, full-time roles, and creative collaborations.</p>
+            <a href="mailto:hello@alexchen.dev" class="contact-email">hello@alexchen.dev</a>
+            <div class="social-links">
+              <a href="#" class="social-link">GitHub</a>
+              <a href="#" class="social-link">Twitter</a>
+              <a href="#" class="social-link">LinkedIn</a>
+              <a href="#" class="social-link">Dribbble</a>
+            </div>
+          </div>
+        </div>
+        <div class="footer">
+          <span>© 2026 Alex Chen</span>
+          <span>Built with Three.js & TypeScript</span>
+        </div>
+      </section>
+    </div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
